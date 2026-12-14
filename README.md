@@ -1,5 +1,14 @@
 # Smart Mars Colony — Backend 1.1.3 (Πανεπιστημιακό Project 2026–2027)
 
+[![CI](https://github.com/train-cell/smart-mars-colony/actions/workflows/ci.yml/badge.svg)](https://github.com/train-cell/smart-mars-colony/actions/workflows/ci.yml)
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![FastAPI](https://img.shields.io/badge/FastAPI-OpenAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](docs/koino/openapi.json)
+[![Tests](https://img.shields.io/badge/Tests-202_Passing_%7C_93.3%25_Cov-brightgreen?style=flat-square)](docs/backend/09-dokimes.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+[![Discussions](https://img.shields.io/badge/GitHub-Discussions-6E5494?style=flat-square&logo=github)](https://github.com/train-cell/smart-mars-colony/discussions)
+
+> **English summary:** Educational Python/FastAPI/SQLite simulation backend for a Mars colony across three subsystems — **Life Support**, **Resources & Greenhouses**, and **Rover Missions** — featuring deterministic physics models, Preview & Confirm atomic commands, idempotency keys, real-time scheduling, dust-storm scenarios, and full OpenAPI documentation (built for a 2026–2027 university HCI course).
+
 Πανεπιστημιακό Python/FastAPI/SQLite backend για τα τρία υποσυστήματα της εργασίας εξαμήνου 2026–2027 (Smart Mars Colony): υποστήριξη ζωής, πόροι/θερμοκήπια και αποστολές rover. Αναπτύχθηκε στα πλαίσια του πανεπιστημιακού μαθήματος ως το επιχειρησιακό backend που υποστηρίζει τη διασύνδεση με το frontend UI και τις απαιτήσεις αλληλεπίδρασης ανθρώπου-υπολογιστή (HCI / Norman / HTA). Παρέχει μετρήσεις με προέλευση, φυσικές προβλέψεις, μόνιμες προεπισκοπήσεις (Preview & Confirm), επιβεβαιωμένες εντολές, πραγματικό χρονικό προγραμματισμό, συναγερμούς και κοινό σενάριο καταιγίδας.
 
 ## Εγκατάσταση και εκκίνηση
@@ -58,3 +67,13 @@ scripts/                   αρχικοποίηση, έλεγχοι και εξ�
 Η υλοποίηση είναι τοπική εκπαιδευτική προσομοίωση. Η επιλογή `X-Id-Xristi` δηλώνει λογαριασμό επίδειξης χωρίς κωδικό ή κρυπτογραφικό αποδεικτικό ταυτότητας. Οι αναγνώσεις είναι δημόσιες στην τοπική εγκατάσταση. Δεν παρέχεται δικτυακή αυθεντικοποίηση για δημόσια διάθεση. Η SQLite σειριοποιεί τις εγγραφές· οι χρόνοι προσομοίωσης εξελίσσονται μόνο με ρητή εντολή βήματος. Δεν υπάρχει πραγματική συσκευή, ραδιοζεύξη ή εξωτερική τηλεμετρία.
 
 Τα φυσικά μοντέλα έχουν δηλωμένες εκπαιδευτικές παραδοχές. Τα τελικά διαγράμματα HTA/Norman, οι οθόνες, τα πραγματικά screenshots, οι δοκιμές με χρήστες, τα ονόματα ομάδας και η ομαδική υποβολή `ergasia1.zip` παραμένουν ευθύνη της ομάδας. Η ολοκλήρωση του backend δεν πιστοποιεί την ολοκλήρωση αυτών των παραδοτέων.
+
+## Συνεισφορά & Κοινότητα / Contributing
+
+- Δες το [CONTRIBUTING.md](CONTRIBUTING.md) για εγκατάσταση με `uv`, ελέγχους (`pytest`, `ruff`, `elegxos_onomatodosias`, `alembic check`) και κανόνες ονοματοδοσίας (default branch: `kyrio`).
+- Άνοιξε [Issue](https://github.com/train-cell/smart-mars-colony/issues/new/choose) ή μπες στα [GitHub Discussions](https://github.com/train-cell/smart-mars-colony/discussions) για απορίες, προτάσεις σεναρίων ή frontend integration.
+- Δες επίσης [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) και [SECURITY.md](SECURITY.md).
+
+## Άδεια / License
+
+Διατίθεται υπό την άδεια [MIT](LICENSE).

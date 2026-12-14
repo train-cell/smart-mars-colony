@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions (Q&A, simulation & frontend integration)
+    url: https://github.com/train-cell/smart-mars-colony/discussions
+    about: Ask questions about the API contract, physics models, or HCI workflows.
+  - name: Security Advisory
+    url: https://github.com/train-cell/smart-mars-colony/security/advisories/new
+    about: Report a security issue privately.

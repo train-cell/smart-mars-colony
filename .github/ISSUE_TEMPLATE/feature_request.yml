@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a new simulation scenario, physics model refinement, or API endpoint
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Problem / motivation
+      description: What simulation or HCI requirement does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the expected API contract, physics model, or scenario behavior.
+    validations:
+      required: true
